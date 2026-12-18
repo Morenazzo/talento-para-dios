@@ -59,6 +59,7 @@ export const en: Diccionario = {
     adopcion: "Adoption",
     transparencia: "Transparency",
     artistas: "Connect",
+    convocatoria: "2027 Call",
     cta: "Support the project",
   },
   hero: {
@@ -376,11 +377,125 @@ export const en: Diccionario = {
     boton: "Visit Haggai Mexico",
   },
   convocatoria: {
-    kicker: "Connect with us",
-    titulo: "Did God give you a song? Let's connect",
+    kicker: "2027 Call · Toluca",
+    titulo: "Seven spots to share your music",
     texto:
-      "This year's call for artists has closed, but we would love to meet you. Tell us about your project or how you would like to join in.",
-    cta: "Connect with us",
+      "Audition for Christian bands and music ministries. We will select seven bands to play live at the Talento para Dios concert at Comunidad Cristiana Fuego Nuevo del Espíritu in Metepec (Greater Toluca area). Tentative date: Saturday, February 27.",
+    cta: "See the call",
+    conecta: "Prefer to write to us? Connect with us",
+  },
+  convocatoria27: {
+    meta: {
+      titulo: "2027 Call: audition for Christian bands and music ministries",
+      descripcion:
+        "Seven spots to play live at the Talento para Dios concert at Comunidad Cristiana Fuego Nuevo del Espíritu in Metepec (Greater Toluca area). Tentative date: Saturday, February 27, 2027. See what we listen for and how to apply.",
+    },
+    kicker: "2027 Call",
+    titulo: "Audition for Christian bands and music ministries",
+    datos: [
+      { etiqueta: "Tentative date", valor: "Sat., February 27" },
+      { etiqueta: "Venue", valor: "Fuego Nuevo del Espíritu · Metepec" },
+      { etiqueta: "Concert", valor: "Up to 2 hours" },
+    ],
+    ctaAbierta: "Submit my application",
+    ctaAvisame: "Notify me when applications open",
+    ctaComo: "How to apply",
+    avisoAsunto: "I want to apply with my band — 2027 Call",
+    avisoCuerpo:
+      "Hello, we are interested in the Talento para Dios 2027 Call (Toluca).\n\nBand or ministry name:\nCity:\nContact (name and WhatsApp):\n",
+    lugares: {
+      titulo: "Seven spots to share your music",
+      numero: "7",
+      numeroEtiqueta: "bands will play live",
+      parrafos: [
+        "We want to get to know your ministry and hear your songs. We will select seven bands to play live. A special band will also join us, with María Núñez as guest singer.",
+        "We will give priority to local bands. Bands from other cities may also apply if they commit to travel, arrive on time for the sound check and take part in the gathering.",
+      ],
+    },
+    audicion: {
+      titulo: "What will we listen for in the audition?",
+      nota: "The selection will be rigorous and will take place before the concert.",
+      items: [
+        {
+          titulo: "Composition and originality",
+          texto:
+            "We look for songs with an idea that develops, melodies that respect the stress of the lyrics and sections with purpose. We want to hear how you turn your influences into a sound of your own.",
+        },
+        {
+          titulo: "Lyrics and biblical foundation",
+          texto:
+            "We will carefully review the theological content, the clarity of the message and its consistency with biblical teaching. You may submit songs of worship, testimony or reflection.",
+        },
+        {
+          titulo: "Tuning and performance",
+          texto:
+            "We will listen to the tuning of the lead voice, the backing vocals and the instruments, as well as pulse, diction and confidence in performing from start to finish.",
+        },
+        {
+          titulo: "Ensemble and creativity",
+          texto:
+            "We will look at entrances, endings, dynamics and room for the voice. If you perform a song by another author, we want to hear what your arrangement adds.",
+        },
+      ],
+    },
+    postularse: {
+      titulo: "How to apply",
+      pasos: [
+        {
+          titulo: "Choose two complete songs",
+          texto:
+            "At least one must be an original composition by your project. The second may be your own or by another author. Record with the same members who would perform at the concert.",
+        },
+        {
+          titulo: "Record live · One video per song in MP4 or MOV",
+          texto:
+            "Do a single take per song, with no cuts, pitch correction or audio or video post-production. If you use backing tracks or sequences, tell us which elements are recorded and which you play live.",
+        },
+        {
+          titulo: "Attach both lyrics",
+          texto:
+            "Include the lyrics exactly as you sing them in the videos. State the title, authorship and length of each song and identify your original compositions.",
+        },
+        {
+          titulo: "Share one folder with all your materials",
+          texto:
+            "Include the band's name, city, a short introduction to your ministry, members and roles, social media and a WhatsApp contact. Make sure the link opens without asking for permission.",
+        },
+      ],
+      nota: "You can record with a phone. Make sure the band can be seen, the lyrics can be understood and the voices and instruments can be told apart. Camera quality and number of followers do not affect the selection.",
+    },
+    encuentro: {
+      titulo: "What does the gathering offer?",
+      texto:
+        "Each band will receive live feedback on the day of the concert, with suggestions for their upcoming rehearsals. You will meet other bands and churches and get special prices on the music, songwriting, audio and AI courses that are scheduled.",
+      certificada: {
+        titulo: "“Talento para Dios Certified Band”",
+        texto:
+          "Selected bands that perform will receive this recognition from Talento para Dios. It will serve as a letter of introduction to partner churches and venues so they can consider you for future invitations.",
+      },
+    },
+    sede: {
+      kicker: "Venue",
+      titulo: "Where the concert will be",
+      texto:
+        "The concert will take place at Comunidad Cristiana Fuego Nuevo del Espíritu, in Metepec, in the Greater Toluca area.",
+      direccionEtiqueta: "Address",
+      cta: "View on Google Maps",
+    },
+    inscripcion: {
+      titulo: "Applications and results",
+      intro:
+        "We are finalizing the last details. Once they are confirmed, we will publish them right here.",
+      porConfirmar: "To be confirmed",
+      abierto: "Available now",
+      filas: {
+        enlace: "Submission link",
+        cierre: "Closing date",
+        resultados: "Results announcement",
+      },
+      avisoTexto:
+        "Want us to let you know as soon as applications open? Write to us with your band's name and your city.",
+    },
   },
   conecta: {
     kicker: "Call closed",

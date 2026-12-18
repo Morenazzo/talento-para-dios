@@ -34,12 +34,20 @@ export function ConvocatoriaBanner({ lang }: { lang: Locale }) {
               </p>
             </div>
 
-            <Link
-              href={ruta(lang, "/aplica")}
-              className="inline-flex min-h-14 items-center justify-center rounded-full bg-dorado px-8 py-3 text-center text-base font-semibold text-noche shadow-[0_0_24px_rgba(212,175,55,0.35)] transition-all hover:bg-dorado-claro hover:shadow-[0_0_36px_rgba(245,216,122,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dorado-claro focus-visible:ring-offset-2 focus-visible:ring-offset-noche"
-            >
-              {t.convocatoria.cta}
-            </Link>
+            <div className="flex flex-col items-center gap-4">
+              <Link
+                href={ruta(lang, "/convocatoria")}
+                className="inline-flex min-h-14 items-center justify-center rounded-full bg-dorado px-8 py-3 text-center text-base font-semibold text-noche shadow-[0_0_24px_rgba(212,175,55,0.35)] transition-all hover:bg-dorado-claro hover:shadow-[0_0_36px_rgba(245,216,122,0.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dorado-claro focus-visible:ring-offset-2 focus-visible:ring-offset-noche"
+              >
+                {t.convocatoria.cta}
+              </Link>
+              <Link
+                href={ruta(lang, "/aplica")}
+                className="text-sm text-marfil-suave underline-offset-4 transition-colors hover:text-dorado-claro hover:underline"
+              >
+                {t.convocatoria.conecta}
+              </Link>
+            </div>
           </div>
         </div>
       </div>

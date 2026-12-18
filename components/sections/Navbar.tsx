@@ -79,6 +79,8 @@ export function Navbar({
     { href: `${inicio}#adopcion`, label: t.adopcion },
     { href: `${inicio}#transparencia`, label: t.transparencia },
     { href: ruta(lang, "/aplica"), label: t.artistas },
+    // Pestaña destacada: la convocatoria vigente.
+    { href: ruta(lang, "/convocatoria"), label: t.convocatoria, destacado: true },
   ];
 
   return (
@@ -92,16 +94,21 @@ export function Navbar({
           className="flex shrink-0 items-center gap-2 whitespace-nowrap font-sans text-sm font-bold uppercase tracking-[0.08em] text-dorado sm:gap-2.5 sm:text-base"
         >
           <Logo className="h-9 w-9 sm:h-11 sm:w-11" title="" sizes="44px" />
-          {/* En pantallas muy angostas el emblema ya trae el nombre: el texto queda solo para lectores */}
-          <span className="max-[399px]:sr-only">{evento.nombre}</span>
+          {/* El emblema ya trae el nombre: en pantallas muy angostas y en escritorio (donde el menú ocupa el ancho) el texto queda solo para lectores */}
+          <span className="max-[399px]:sr-only xl:sr-only">{evento.nombre}</span>
         </Link>
 
-        <ul className="hidden items-center gap-6 lg:flex">
+        <ul className="hidden items-center gap-5 xl:flex 2xl:gap-6">
           {enlaces.map((e) => (
             <li key={e.href}>
               <a
                 href={e.href}
-                className="text-sm text-marfil-suave transition-colors hover:text-dorado-claro"
+                className={cn(
+                  "whitespace-nowrap text-sm transition-colors hover:text-dorado-claro",
+                  e.destacado
+                    ? "rounded-full border border-dorado/60 bg-dorado/10 px-3 py-1 font-semibold text-dorado-claro hover:bg-dorado/20"
+                    : "text-marfil-suave"
+                )}
               >
                 {e.label}
               </a>
@@ -124,7 +131,7 @@ export function Navbar({
           </li>
         </ul>
 
-        <div className="flex items-center gap-3 lg:hidden">
+        <div className="flex items-center gap-3 xl:hidden">
           <SelectorIdioma
             lang={lang}
             hrefs={cambioIdioma}
@@ -146,14 +153,19 @@ export function Navbar({
       {abierto && (
         <ul
           id="menu-movil"
-          className="container flex flex-col gap-1 border-t border-white/5 pb-4 pt-2 lg:hidden"
+          className="container flex flex-col gap-1 border-t border-white/5 pb-4 pt-2 xl:hidden"
         >
           {enlaces.map((e) => (
             <li key={e.href}>
               <a
                 href={e.href}
                 onClick={() => setAbierto(false)}
-                className="block rounded-lg px-3 py-2.5 text-marfil-suave hover:bg-white/5 hover:text-dorado-claro"
+                className={cn(
+                  "block rounded-lg px-3 py-2.5 hover:bg-white/5 hover:text-dorado-claro",
+                  e.destacado
+                    ? "font-semibold text-dorado-claro"
+                    : "text-marfil-suave"
+                )}
               >
                 {e.label}
               </a>

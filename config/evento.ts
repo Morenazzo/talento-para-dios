@@ -15,6 +15,46 @@
  */
 export const convocatoriaAbierta = false;
 
+/**
+ * Convocatoria 2027 — audición para bandas y ministerios (/convocatoria).
+ * Concierto en la zona metropolitana de Toluca, en Comunidad Cristiana Fuego
+ * Nuevo del Espíritu (Metepec). Fuente: PDF "Convocatoria 2027" y datos de la sede.
+ *
+ * Los tres datos de `inscripcion` estaban "por confirmar". Cuando existan,
+ * llénalos aquí y la página se actualiza sola (en español e inglés):
+ *  - `enlaceEnvio`: URL donde las bandas envían su carpeta. Con enlace, el
+ *    botón pasa de "Avísame cuando abra" a "Enviar mi postulación".
+ *  - `cierre` y `resultados`: fechas ISO "AAAA-MM-DD" (p. ej. "2027-02-05").
+ *  - `fechaConfirmada`: pásalo a `true` cuando la fecha deje de ser tentativa.
+ */
+export const convocatoria2027 = {
+  /** Sábado 27 de febrero de 2027. */
+  fecha: "2027-02-27",
+  fechaConfirmada: false,
+  sede: {
+    nombre: "Comunidad Cristiana Fuego Nuevo del Espíritu",
+    /** Dirección en líneas, tal como la dio la iglesia. */
+    direccion: [
+      "Blvd. Solidaridad las Torres 210",
+      "Las Arboledas, San Salvador Tizatlalli",
+      "Metepec, Estado de México",
+    ],
+    /** Búsqueda en Google Maps con el nombre y la dirección. */
+    mapaUrl:
+      "https://www.google.com/maps/search/?api=1&query=" +
+      encodeURIComponent(
+        "Comunidad Cristiana Fuego Nuevo del Espíritu, Blvd. Solidaridad las Torres 210, Las Arboledas, San Salvador Tizatlalli, Metepec, Estado de México"
+      ),
+  },
+  ciudad: "Metepec (zona metropolitana de Toluca), México",
+  lugares: 7,
+  inscripcion: {
+    enlaceEnvio: null as string | null,
+    cierre: null as string | null,
+    resultados: null as string | null,
+  },
+};
+
 export interface Artista {
   /** Clave para buscar sus textos en `lib/i18n` (artistas.detalle). */
   id: string;
