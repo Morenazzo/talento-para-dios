@@ -353,10 +353,79 @@ export const en: Diccionario = {
   },
   footer: {
     contacto: "Contact",
+    privacidad: "Privacy notice",
     lema: "Boosting emerging Christian talent to evangelize and transform culture.",
     apoyo: "With the support of Haggai International",
     legal: "Thank you to everyone who made this night possible.",
     derechos: "Talento para Dios ®. All rights reserved.",
+  },
+  privacidad: {
+    meta: {
+      titulo: "Privacy notice",
+      descripcion:
+        "How Talento para Dios handles the personal data it receives in the 2027 Call: what data, why, with whom, and how to exercise your rights.",
+    },
+    kicker: "Privacy notice",
+    titulo: "How we protect your data",
+    actualizado: "Last updated:",
+    responsableTitulo: "Data controller",
+    responsableTexto:
+      "is responsible for handling your personal data, in accordance with Mexico's Federal Law on the Protection of Personal Data Held by Private Parties.",
+    domicilio: "Address:",
+    contacto: "Contact for this notice:",
+    volver: "Back to the call",
+    secciones: [
+      {
+        titulo: "What data we collect",
+        parrafos: ["When a band applies to the 2027 Call we collect:"],
+        lista: [
+          "Band or ministry details: name, city, introduction and social media.",
+          "Contact details: the contact person's name, WhatsApp number and, if shared, email address.",
+          "Member details: their names and the roles they play.",
+          "Song details and the link to the folder with the videos and lyrics you share.",
+          "If you write to us by email: whatever you include in your message.",
+        ],
+        cierre:
+          "We do not ask for financial data. Because of the nature of the project, information about your ministry may reveal religious beliefs, which the law treats as sensitive data; we process it only for the purposes of this notice and with your express consent when you tick the box on the form.",
+      },
+      {
+        titulo: "What we use your data for",
+        lista: [
+          "To evaluate applications and select the bands for the concert.",
+          "To contact you by WhatsApp or email about your application, the sound check and the concert.",
+          "To organize the concert and, if you are selected, to grant the “Talento para Dios Certified Band” recognition.",
+        ],
+      },
+      {
+        titulo: "Who we share it with",
+        parrafos: [
+          "We do not sell your data. It is stored with third-party services that provide us with hosting and spreadsheets (Google and Vercel), which process it on our behalf.",
+          "If your band is selected, its name, city and social media will be made public to promote the concert.",
+        ],
+      },
+      {
+        titulo: "Your members' data",
+        parrafos: [
+          "Whoever applies declares that they have the members' consent to share their names and roles with Talento para Dios.",
+        ],
+      },
+      {
+        titulo: "How long we keep it",
+        parrafos: [
+          "For as long as needed for the purposes above, or until you ask us to delete it.",
+        ],
+      },
+      {
+        titulo: "Your rights",
+        parrafos: [
+          "You may access your data, correct it, delete it or object to its processing (ARCO rights), and withdraw your consent, by writing to the contact email. Include your name, your band and what you are requesting. We will reply within the time limits set by law.",
+        ],
+      },
+      {
+        titulo: "Changes to this notice",
+        parrafos: ["We will publish any change on this same page."],
+      },
+    ],
   },
   agradecimiento: {
     kicker: "Thank you",
@@ -556,6 +625,9 @@ export const en: Diccionario = {
           "We recorded live, in a single take per song, with no cuts, pitch correction or audio or video post-production.",
         confIntegrantes:
           "The members in the videos are the same people who would perform at the concert.",
+        confPrivacidadAntes: "We read the ",
+        confPrivacidadEnlace: "privacy notice",
+        confPrivacidadDespues: " and have the members' consent to share their data.",
         confContacto:
           "We authorize the Talento para Dios team to review our material and contact us by WhatsApp or email.",
       },
@@ -569,6 +641,7 @@ export const en: Diccionario = {
       errorEnlace: "Enter a full link starting with https://",
       errorNumero: "Enter a number of 1 or more.",
       errorPaso: "Check the marked fields to continue.",
+      errorCerrada: "Applications have closed. Thank you for wanting to take part; write to us if you have questions.",
       errorEnvio:
         "We could not send your application right now. Please try again in a few minutes.",
       exito: {

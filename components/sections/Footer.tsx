@@ -1,6 +1,7 @@
 import { Instagram, Youtube, Facebook, Mail } from "lucide-react";
+import Link from "next/link";
 import { Logo } from "@/components/Logo";
-import { getDiccionario, type Locale } from "@/lib/i18n";
+import { getDiccionario, ruta, type Locale } from "@/lib/i18n";
 import { evento } from "@/config/evento";
 
 
@@ -83,6 +84,12 @@ export function Footer({ lang }: { lang: Locale }) {
         <p className="text-xs text-marfil-suave/70">
           © {anio} {t.footer.derechos}
         </p>
+        <Link
+          href={ruta(lang, "/privacidad")}
+          className="text-xs text-marfil-suave underline-offset-4 transition-colors hover:text-dorado-claro hover:underline"
+        >
+          {t.footer.privacidad}
+        </Link>
       </div>
     </footer>
   );

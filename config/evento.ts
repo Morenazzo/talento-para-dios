@@ -57,10 +57,34 @@ export const convocatoria2027 = {
   ciudad: "Metepec (zona metropolitana de Toluca), México",
   lugares: 7,
   inscripcion: {
-    modo: "vista-previa" as "proximamente" | "vista-previa" | "abierta",
-    cierre: null as string | null,
+    modo: "abierta" as "proximamente" | "vista-previa" | "abierta",
+    /** Finales de enero de 2027 (último día para postular, hora del centro de México). */
+    cierre: "2027-01-31" as string | null,
     resultados: null as string | null,
   },
+};
+
+/**
+ * ¿Se aceptan postulaciones ahora? Modo "abierta" y, si hay fecha de cierre,
+ * hasta el final de ese día (hora del centro de México, UTC-6).
+ */
+export function inscripcionVigente(ahora: Date = new Date()) {
+  const { modo, cierre } = convocatoria2027.inscripcion;
+  if (modo !== "abierta") return false;
+  if (!cierre) return true;
+  return ahora.getTime() <= new Date(`${cierre}T23:59:59-06:00`).getTime();
+}
+
+/**
+ * Aviso de privacidad (/privacidad). La ley (LFPDPPP) exige que el aviso
+ * indique la identidad y el domicilio de quien trata los datos: PENDIENTE
+ * llenar `domicilio` (y, si aplica, el nombre legal completo en `responsable`)
+ * y que lo revise quien lleve lo legal. Mientras sea `null`, no se muestra.
+ */
+export const privacidad = {
+  responsable: "Talento para Dios",
+  domicilio: null as string | null,
+  actualizado: "2026-12-18",
 };
 
 export interface Artista {

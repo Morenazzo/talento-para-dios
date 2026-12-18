@@ -5,7 +5,7 @@ const SITIO = evento.sitio;
 
 /** Cada página en sus dos idiomas, declarándose como equivalentes entre sí. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paginas = ["", "/convocatoria", "/aplica"];
+  const paginas = ["", "/convocatoria", "/aplica", "/privacidad"];
   // El formulario solo se publica a Google cuando la inscripción está abierta.
   if (convocatoria2027.inscripcion.modo === "abierta") {
     paginas.push("/convocatoria/postular");

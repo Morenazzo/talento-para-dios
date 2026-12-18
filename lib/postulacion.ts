@@ -35,7 +35,10 @@ export const PASOS_POSTULACION = [
     ],
   },
   { id: "carpeta", campos: ["enlaceCarpeta", "carpetaAbre"] },
-  { id: "confirmacion", campos: ["confVivo", "confIntegrantes", "confContacto"] },
+  {
+    id: "confirmacion",
+    campos: ["confVivo", "confIntegrantes", "confContacto", "aceptaPrivacidad"],
+  },
 ] as const;
 
 export type PasoPostulacion = (typeof PASOS_POSTULACION)[number]["id"];

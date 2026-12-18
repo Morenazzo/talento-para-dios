@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { convocatoria2027 } from "@/config/evento";
+import { convocatoria2027, inscripcionVigente } from "@/config/evento";
 import { CAMPOS_POSTULACION, validarPostulacion } from "@/lib/postulacion";
 
 /**
@@ -25,6 +25,11 @@ export async function POST(request: Request) {
       { error: "La inscripción todavía no está abierta." },
       { status: 410 }
     );
+  }
+
+  // Con fecha de cierre: después de ese día ya no se aceptan postulaciones.
+  if (modo === "abierta" && !inscripcionVigente()) {
+    return NextResponse.json({ error: "La inscripción ya cerró." }, { status: 410 });
   }
 
   const datos = await request.json().catch(() => null);
