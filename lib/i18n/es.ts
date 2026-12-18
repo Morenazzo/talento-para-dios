@@ -397,7 +397,7 @@ export const es = {
       { etiqueta: "Sede", valor: "Fuego Nuevo del Espíritu · Metepec" },
       { etiqueta: "Concierto", valor: "Hasta 2 horas" },
     ],
-    ctaAbierta: "Enviar mi postulación",
+    ctaAbierta: "Postular mi banda",
     ctaAvisame: "Avísame cuando abra la inscripción",
     ctaComo: "Cómo postularse",
     avisoAsunto: "Quiero postular mi banda — Convocatoria 2027",
@@ -472,6 +472,113 @@ export const es = {
         titulo: "«Banda Talento para Dios certificada»",
         texto:
           "Las bandas seleccionadas que se presenten recibirán este reconocimiento de Talento para Dios. Les servirá como carta de presentación ante iglesias y recintos asociados para que puedan considerarlas en futuras invitaciones.",
+      },
+    },
+    mision: {
+      kicker: "Misión y propósito",
+      convocatoria:
+        "Esta convocatoria es parte de esa misión. Buscamos misioneros musicales: bandas y ministerios que buscan más que fama — llevar el mensaje de Cristo e impactar a la sociedad a través de sus canciones.",
+      compactoIntro: "Esta audición existe para algo más que un concierto:",
+    },
+    postular: {
+      meta: {
+        titulo: "Postula a tu banda — Convocatoria 2027",
+        descripcion:
+          "Formulario de postulación a la audición de Talento para Dios 2027: datos de la banda, dos canciones en vivo y una carpeta con tus materiales.",
+      },
+      kicker: "Convocatoria 2027",
+      titulo: "Postula a tu banda",
+      intro:
+        "Cuéntennos quiénes son, qué dos canciones van a presentar y compartan una carpeta con sus videos y letras. Les toma unos 10 minutos.",
+      vistaPrevia:
+        "Vista previa para el equipo: así se verá cuando abra la inscripción. Lo que escribas aquí no se envía ni se guarda.",
+      volver: "Volver a la convocatoria",
+      antes: {
+        titulo: "Antes de empezar, tengan listo",
+        items: [
+          "Dos canciones completas grabadas en vivo, una sola toma cada una, en MP4 o MOV. Al menos una debe ser composición original del proyecto.",
+          "Las dos letras, tal como las cantan en los videos.",
+          "Una carpeta (Drive, Dropbox…) con los dos videos y las dos letras, con un enlace que abra sin solicitar permiso.",
+        ],
+      },
+      obligatorio: "Los campos marcados con * son obligatorios.",
+      paso: "Paso",
+      de: "de",
+      pasos: {
+        banda: "Tu banda",
+        integrantes: "Integrantes",
+        cancion1: "Canción 1 · original",
+        cancion2: "Canción 2",
+        carpeta: "Carpeta de materiales",
+        confirmacion: "Confirmación",
+      },
+      campos: {
+        nombreBanda: "Nombre de la banda o ministerio",
+        ciudad: "Ciudad",
+        origen: "¿Desde dónde se postulan?",
+        local: "Somos de Toluca y la zona",
+        localAyuda: "Daremos prioridad a las bandas locales.",
+        foranea: "Venimos de otra ciudad",
+        foraneaAyuda:
+          "Pueden postularse si se comprometen a viajar, llegar puntualmente a la prueba de sonido y participar en el encuentro.",
+        compromisoViaje:
+          "Nos comprometemos a viajar, llegar puntualmente a la prueba de sonido y participar en el encuentro.",
+        presentacion: "Breve presentación del ministerio",
+        presentacionAyuda: "Quiénes son, de dónde vienen y qué los mueve. Unas 3 o 4 líneas.",
+        redes: "Redes sociales",
+        redesAyuda: "Instagram, YouTube, Spotify… pueden poner más de una.",
+        contactoNombre: "Nombre de la persona de contacto",
+        whatsapp: "WhatsApp de contacto",
+        correo: "Correo electrónico (opcional)",
+        numIntegrantes: "Número de integrantes",
+        integrantes: "Integrantes y funciones",
+        integrantesAyuda:
+          "Un integrante por línea, con su función. Deben ser los mismos que aparecen en los videos y que se presentarían en el concierto.",
+        integrantesEjemplo: "María — voz\nJuan — guitarra",
+        titulo: "Título de la canción",
+        autoria: "Autoría",
+        autoriaAyuda: "Quién escribió letra y música.",
+        duracion: "Duración",
+        duracionEjemplo: "4:30",
+        tipo: "Esta canción es…",
+        propia: "Composición propia",
+        otroAutor: "De otro autor",
+        otroAutorAyuda: "Queremos escuchar qué aporta su arreglo.",
+        pistas: "¿Usan pistas o secuencias en esta canción?",
+        pistasDetalle: "¿Qué elementos están grabados y cuáles interpretan en vivo?",
+        si: "Sí",
+        no: "No",
+        enlaceCarpeta: "Enlace a la carpeta con todos los materiales",
+        enlaceCarpetaAyuda:
+          "Debe incluir los dos videos (MP4 o MOV, una toma por canción, sin cortes, corrección de afinación ni posproducción) y las dos letras, con título, autoría y duración de cada canción, identificando las originales.",
+        carpetaAbre: "Comprobamos que el enlace abre sin solicitar permiso.",
+        confVivo:
+          "Grabamos en vivo, en una sola toma por canción, sin cortes, corrección de afinación ni posproducción de audio o video.",
+        confIntegrantes:
+          "Los integrantes de los videos son los mismos que se presentarían en el concierto.",
+        confContacto:
+          "Autorizamos que el equipo de Talento para Dios revise nuestro material y nos contacte por WhatsApp o correo.",
+      },
+      carpetaNota:
+        "Pueden grabar con un celular. Cuiden que se vea a la banda, se entienda la letra y se distingan las voces y los instrumentos. La calidad de la cámara y el número de seguidores no influyen en la selección.",
+      atras: "Atrás",
+      siguiente: "Siguiente",
+      enviar: "Enviar postulación",
+      enviando: "Enviando…",
+      errorCampo: "Este campo es obligatorio.",
+      errorEnlace: "Escribe un enlace completo que empiece con https://",
+      errorNumero: "Escribe un número de 1 o más.",
+      errorPaso: "Revisa los campos marcados para continuar.",
+      errorEnvio:
+        "No pudimos enviar su postulación en este momento. Intenten de nuevo en unos minutos.",
+      exito: {
+        titulo: "¡Recibimos su postulación!",
+        texto:
+          "Revisaremos su material y los contactaremos por WhatsApp o correo. Gracias por compartir su música.",
+        textoVistaPrevia:
+          "Así se vería la confirmación. Como esto es una vista previa, no se envió ni se guardó nada.",
+        otra: "Llenar otra postulación",
+        volver: "Volver a la convocatoria",
       },
     },
     sede: {

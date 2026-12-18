@@ -20,12 +20,20 @@ export const convocatoriaAbierta = false;
  * Concierto en la zona metropolitana de Toluca, en Comunidad Cristiana Fuego
  * Nuevo del Espíritu (Metepec). Fuente: PDF "Convocatoria 2027" y datos de la sede.
  *
- * Los tres datos de `inscripcion` estaban "por confirmar". Cuando existan,
- * llénalos aquí y la página se actualiza sola (en español e inglés):
- *  - `enlaceEnvio`: URL donde las bandas envían su carpeta. Con enlace, el
- *    botón pasa de "Avísame cuando abra" a "Enviar mi postulación".
- *  - `cierre` y `resultados`: fechas ISO "AAAA-MM-DD" (p. ej. "2027-02-05").
- *  - `fechaConfirmada`: pásalo a `true` cuando la fecha deje de ser tentativa.
+ * `inscripcion.modo` controla el formulario de postulación (/convocatoria/postular):
+ *  - "proximamente": el formulario no existe (404) y la página ofrece
+ *    "Avísame cuando abra" por correo. Es el estado publicado hoy.
+ *  - "vista-previa": el formulario existe en /convocatoria/postular pero sin
+ *    ningún enlace desde el sitio (hay que compartir la URL directa): se
+ *    puede llenar, pero NO envía ni guarda nada, no se indexa y muestra un
+ *    aviso. Sirve para revisarlo con el equipo o la dirección. La página
+ *    pública /convocatoria sigue mostrando "Avísame cuando abra".
+ *  - "abierta": el formulario envía las postulaciones a Google Sheets
+ *    (requiere POSTULACIONES_WEBHOOK_URL en Vercel; ver docs/).
+ *
+ * `cierre` y `resultados` (fechas ISO "AAAA-MM-DD", p. ej. "2027-02-05")
+ * siguen "por confirmar"; al llenarlas la página las muestra sola.
+ * `fechaConfirmada`: pásalo a `true` cuando la fecha deje de ser tentativa.
  */
 export const convocatoria2027 = {
   /** Sábado 27 de febrero de 2027. */
@@ -49,7 +57,7 @@ export const convocatoria2027 = {
   ciudad: "Metepec (zona metropolitana de Toluca), México",
   lugares: 7,
   inscripcion: {
-    enlaceEnvio: null as string | null,
+    modo: "vista-previa" as "proximamente" | "vista-previa" | "abierta",
     cierre: null as string | null,
     resultados: null as string | null,
   },

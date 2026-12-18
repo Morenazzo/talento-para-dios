@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CalendarDays, MapPin, Clock, Mic2, ArrowRight, ExternalLink } from "lucide-react";
 import { imagenOg } from "@/lib/imagen-og";
 import { SiteNavbar } from "@/components/sections/SiteNavbar";
 import { Footer } from "@/components/sections/Footer";
+import { MisionConvocatoria } from "@/components/convocatoria/MisionConvocatoria";
 import { Logo } from "@/components/Logo";
 import { getDiccionario, esLocale, ruta, type Locale } from "@/lib/i18n";
 import { evento, convocatoria2027 } from "@/config/evento";
@@ -69,23 +71,21 @@ export default function ConvocatoriaPage({
   if (!esLocale(params.lang)) notFound();
   const { lang } = params;
   const c = getDiccionario(lang).convocatoria27;
-  const { enlaceEnvio, cierre, resultados } = convocatoria2027.inscripcion;
+  const { modo, cierre, resultados } = convocatoria2027.inscripcion;
+  // El formulario solo se enlaza desde aquí cuando la inscripción está abierta.
+  // En "vista-previa" existe, pero sin enlaces: se comparte la URL directa.
+  const hayFormulario = modo === "abierta";
 
   const avisoHref = `mailto:${evento.contacto.correo}?subject=${encodeURIComponent(
     c.avisoAsunto
   )}&body=${encodeURIComponent(c.avisoCuerpo)}`;
 
-  /** Con enlace de envío: postular. Sin él: pedir aviso por correo. */
-  const cta = enlaceEnvio ? (
-    <a
-      href={enlaceEnvio}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={BOTON}
-    >
+  /** Con formulario (abierto o en vista previa): postular. Sin él: pedir aviso por correo. */
+  const cta = hayFormulario ? (
+    <Link href={ruta(lang, "/convocatoria/postular")} className={BOTON}>
       {c.ctaAbierta}
       <ArrowRight aria-hidden className="h-5 w-5" />
-    </a>
+    </Link>
   ) : (
     <a href={avisoHref} className={BOTON}>
       {c.ctaAvisame}
@@ -95,8 +95,8 @@ export default function ConvocatoriaPage({
   const filas = [
     {
       etiqueta: c.inscripcion.filas.enlace,
-      valor: enlaceEnvio ? c.inscripcion.abierto : c.inscripcion.porConfirmar,
-      listo: Boolean(enlaceEnvio),
+      valor: hayFormulario ? c.inscripcion.abierto : c.inscripcion.porConfirmar,
+      listo: hayFormulario,
     },
     {
       etiqueta: c.inscripcion.filas.cierre,
@@ -162,6 +162,8 @@ export default function ConvocatoriaPage({
             </div>
           </div>
         </section>
+
+        <MisionConvocatoria lang={lang} />
 
         {/* Siete lugares */}
         <section
@@ -403,7 +405,7 @@ export default function ConvocatoriaPage({
             </dl>
 
             <div className="mt-10 flex flex-col items-start gap-5">
-              {!enlaceEnvio && (
+              {!hayFormulario && (
                 <p className="text-sm leading-relaxed text-marfil-suave">
                   {c.inscripcion.avisoTexto}
                 </p>
