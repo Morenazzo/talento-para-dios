@@ -57,6 +57,7 @@ export const es = {
     adopcion: "Adopción",
     transparencia: "Transparencia",
     artistas: "Conecta",
+    convocatoria: "Convocatoria 2027",
     cta: "Apoya el proyecto",
   },
   hero: {
@@ -376,11 +377,125 @@ export const es = {
     boton: "Visitar Haggai México",
   },
   convocatoria: {
-    kicker: "Conecta con nosotros",
-    titulo: "¿Dios te dio una canción? Conectemos",
+    kicker: "Convocatoria 2027 · Toluca",
+    titulo: "Siete lugares para compartir tu música",
     texto:
-      "La convocatoria de este año ya cerró, pero nos encantaría conocerte. Cuéntanos de tu proyecto o de cómo quieres sumarte.",
-    cta: "Conecta con nosotros",
+      "Audición para bandas y ministerios cristianos. Seleccionaremos a siete bandas para tocar en vivo en el concierto de Talento para Dios, en la Comunidad Cristiana Fuego Nuevo del Espíritu, en Metepec (zona metropolitana de Toluca). Fecha tentativa: sábado 27 de febrero.",
+    cta: "Ver la convocatoria",
+    conecta: "¿Prefieres escribirnos? Conecta con nosotros",
+  },
+  convocatoria27: {
+    meta: {
+      titulo: "Convocatoria 2027: audición para bandas y ministerios cristianos",
+      descripcion:
+        "Siete lugares para tocar en vivo en el concierto de Talento para Dios en la Comunidad Cristiana Fuego Nuevo del Espíritu, en Metepec (zona metropolitana de Toluca). Fecha tentativa: sábado 27 de febrero de 2027. Conoce los criterios de la audición y cómo postularte.",
+    },
+    kicker: "Convocatoria 2027",
+    titulo: "Audición para bandas y ministerios cristianos",
+    datos: [
+      { etiqueta: "Fecha tentativa", valor: "Sáb. 27 de febrero" },
+      { etiqueta: "Sede", valor: "Fuego Nuevo del Espíritu · Metepec" },
+      { etiqueta: "Concierto", valor: "Hasta 2 horas" },
+    ],
+    ctaAbierta: "Enviar mi postulación",
+    ctaAvisame: "Avísame cuando abra la inscripción",
+    ctaComo: "Cómo postularse",
+    avisoAsunto: "Quiero postular mi banda — Convocatoria 2027",
+    avisoCuerpo:
+      "Hola, nos interesa la Convocatoria 2027 de Talento para Dios (Toluca).\n\nNombre de la banda o ministerio:\nCiudad:\nContacto (nombre y WhatsApp):\n",
+    lugares: {
+      titulo: "Siete lugares para compartir su música",
+      numero: "7",
+      numeroEtiqueta: "bandas tocarán en vivo",
+      parrafos: [
+        "Queremos conocer su ministerio y escuchar sus canciones. Seleccionaremos a siete bandas para tocar en vivo. También nos acompañará una banda especial con María Núñez como cantante invitada.",
+        "Daremos prioridad a las bandas locales. También pueden postularse desde otras ciudades si se comprometen a viajar, llegar puntualmente a la prueba de sonido y participar en el encuentro.",
+      ],
+    },
+    audicion: {
+      titulo: "¿Qué escucharemos en la audición?",
+      nota: "La selección será rigurosa y se realizará antes del concierto.",
+      items: [
+        {
+          titulo: "Composición y originalidad",
+          texto:
+            "Buscamos canciones con una idea que se desarrolle, melodías que respeten los acentos de la letra y secciones con intención. Nos interesa escuchar cómo transforman sus influencias en un sonido propio.",
+        },
+        {
+          titulo: "Letra y fundamento bíblico",
+          texto:
+            "Revisaremos con cuidado el contenido teológico, la claridad del mensaje y su coherencia con la enseñanza bíblica. Pueden presentar canciones de adoración, testimonio o reflexión.",
+        },
+        {
+          titulo: "Afinación e interpretación",
+          texto:
+            "Escucharemos la afinación de la voz principal, los coros y los instrumentos, así como el pulso, la dicción y la seguridad al interpretar de principio a fin.",
+        },
+        {
+          titulo: "Ensamble y creatividad",
+          texto:
+            "Valoraremos entradas, cierres, dinámica y espacio para la voz. Si interpretan una canción de otro autor, queremos escuchar qué aporta su arreglo.",
+        },
+      ],
+    },
+    postularse: {
+      titulo: "Cómo postularse",
+      pasos: [
+        {
+          titulo: "Elijan dos canciones completas",
+          texto:
+            "Al menos una debe ser una composición original del proyecto. La segunda puede ser propia o de otro autor. Graben con los mismos integrantes que se presentarían en el concierto.",
+        },
+        {
+          titulo: "Graben en vivo · Un video por canción en MP4 o MOV",
+          texto:
+            "Hagan una sola toma por canción, sin cortes, corrección de afinación ni posproducción de audio o video. Si usan pistas o secuencias, indiquen qué elementos están grabados y cuáles interpretan en vivo.",
+        },
+        {
+          titulo: "Adjunten las dos letras",
+          texto:
+            "Incluyan las letras tal como las cantan en los videos. Indiquen título, autoría y duración de cada canción e identifiquen sus composiciones originales.",
+        },
+        {
+          titulo: "Compartan una carpeta con todos los materiales",
+          texto:
+            "Incluyan nombre de la banda, ciudad, breve presentación del ministerio, integrantes y funciones, redes sociales y un contacto de WhatsApp. Comprueben que el enlace abra sin solicitar permiso.",
+        },
+      ],
+      nota: "Pueden grabar con un celular. Cuiden que se vea a la banda, se entienda la letra y se distingan las voces y los instrumentos. La calidad de la cámara y el número de seguidores no influyen en la selección.",
+    },
+    encuentro: {
+      titulo: "¿Qué ofrece el encuentro?",
+      texto:
+        "Cada banda recibirá retroalimentación en vivo el día del concierto, con sugerencias para sus próximos ensayos. Podrán conocer a otras bandas e iglesias y acceder a precios especiales en los cursos de música, composición, audio e IA que se programen.",
+      certificada: {
+        titulo: "«Banda Talento para Dios certificada»",
+        texto:
+          "Las bandas seleccionadas que se presenten recibirán este reconocimiento de Talento para Dios. Les servirá como carta de presentación ante iglesias y recintos asociados para que puedan considerarlas en futuras invitaciones.",
+      },
+    },
+    sede: {
+      kicker: "Sede",
+      titulo: "Dónde será el concierto",
+      texto:
+        "El concierto será en la Comunidad Cristiana Fuego Nuevo del Espíritu, en Metepec, zona metropolitana de Toluca.",
+      direccionEtiqueta: "Dirección",
+      cta: "Ver en Google Maps",
+    },
+    inscripcion: {
+      titulo: "Inscripción y resultados",
+      intro:
+        "Estamos cerrando los últimos detalles. Cuando estén confirmados, los publicaremos aquí mismo.",
+      porConfirmar: "Por confirmar",
+      abierto: "Ya disponible",
+      filas: {
+        enlace: "Enlace de envío",
+        cierre: "Fecha de cierre",
+        resultados: "Anuncio de resultados",
+      },
+      avisoTexto:
+        "¿Quieres que te avisemos en cuanto abra? Escríbenos con el nombre de tu banda y tu ciudad.",
+    },
   },
   conecta: {
     kicker: "Convocatoria cerrada",
