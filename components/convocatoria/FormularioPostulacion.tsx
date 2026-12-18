@@ -187,7 +187,7 @@ function Casilla({
   error,
 }: {
   name: string;
-  label: string;
+  label: ReactNode;
   error?: string;
 }) {
   return (
@@ -264,7 +264,7 @@ export function FormularioPostulacion({
   const formRef = useRef<HTMLFormElement>(null);
   const [paso, setPaso] = useState(0);
   const [errores, setErrores] = useState<Record<string, string>>({});
-  const [estado, setEstado] = useState<"idle" | "enviando" | "exito" | "error">("idle");
+  const [estado, setEstado] = useState<"idle" | "enviando" | "exito" | "error" | "cerrada">("idle");
   // Opciones que cambian lo que se muestra o se exige.
   const [origen, setOrigen] = useState("");
   const [c1Pistas, setC1Pistas] = useState("");
@@ -351,6 +351,10 @@ export function FormularioPostulacion({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(datos),
       });
+      if (res.status === 410) {
+        setEstado("cerrada");
+        return;
+      }
       if (!res.ok) throw new Error();
       setEstado("exito");
     } catch {
@@ -545,7 +549,32 @@ export function FormularioPostulacion({
         <Casilla name="confVivo" label={f.confVivo} error={errores.confVivo} />
         <Casilla name="confIntegrantes" label={f.confIntegrantes} error={errores.confIntegrantes} />
         <Casilla name="confContacto" label={f.confContacto} error={errores.confContacto} />
+        <Casilla
+          name="aceptaPrivacidad"
+          error={errores.aceptaPrivacidad}
+          label={
+            <>
+              {f.confPrivacidadAntes}
+              <Link
+                href={ruta(lang, "/privacidad")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-dorado-claro underline underline-offset-4 hover:text-dorado"
+              >
+                {f.confPrivacidadEnlace}
+              </Link>
+              {f.confPrivacidadDespues}
+            </>
+          }
+        />
       </section>
+
+      {estado === "cerrada" && (
+        <p role="alert" className="flex items-center gap-2 rounded-xl border border-red-400/30 bg-red-950/30 p-4 text-sm text-red-200">
+          <AlertCircle aria-hidden className="h-4 w-4 shrink-0" />
+          {p.errorCerrada}
+        </p>
+      )}
 
       {estado === "error" && (
         <p role="alert" className="flex items-center gap-2 rounded-xl border border-red-400/30 bg-red-950/30 p-4 text-sm text-red-200">

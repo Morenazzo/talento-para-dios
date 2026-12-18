@@ -352,11 +352,80 @@ export const es = {
   },
   footer: {
     contacto: "Contacto",
+    privacidad: "Aviso de privacidad",
     lema: "Impulsando talento emergente cristiano para evangelizar y transformar la cultura.",
     apoyo: "Con el apoyo de Haggai International",
     legal:
       "Gracias a todos los que hicieron posible esta noche.",
     derechos: "Talento para Dios ®. Todos los derechos reservados.",
+  },
+  privacidad: {
+    meta: {
+      titulo: "Aviso de privacidad",
+      descripcion:
+        "Cómo Talento para Dios trata los datos personales que recibe en la Convocatoria 2027: qué datos, para qué, con quién y cómo ejercer sus derechos.",
+    },
+    kicker: "Aviso de privacidad",
+    titulo: "Cómo cuidamos sus datos",
+    actualizado: "Última actualización:",
+    responsableTitulo: "Responsable del tratamiento",
+    responsableTexto:
+      "es responsable de tratar sus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.",
+    domicilio: "Domicilio:",
+    contacto: "Contacto para este aviso:",
+    volver: "Volver a la convocatoria",
+    secciones: [
+      {
+        titulo: "Qué datos recabamos",
+        parrafos: ["Cuando una banda se postula a la Convocatoria 2027 recabamos:"],
+        lista: [
+          "Datos de la banda o ministerio: nombre, ciudad, presentación y redes sociales.",
+          "Datos de contacto: nombre de la persona de contacto, número de WhatsApp y, si lo comparten, correo electrónico.",
+          "Datos de los integrantes: sus nombres y las funciones que desempeñan.",
+          "Datos de las canciones y el enlace a la carpeta con los videos y las letras que ustedes comparten.",
+          "Si nos escriben por correo: lo que incluyan en su mensaje.",
+        ],
+        cierre:
+          "No pedimos datos financieros. Por la naturaleza del proyecto, la información sobre su ministerio puede revelar convicciones religiosas, que la ley considera datos sensibles; los tratamos solo para las finalidades de este aviso y con su consentimiento expreso al marcar la casilla del formulario.",
+      },
+      {
+        titulo: "Para qué usamos sus datos",
+        lista: [
+          "Evaluar las postulaciones y seleccionar a las bandas del concierto.",
+          "Contactarlos por WhatsApp o correo sobre su postulación, la prueba de sonido y el concierto.",
+          "Organizar el concierto y, si son seleccionados, otorgar el reconocimiento «Banda Talento para Dios certificada».",
+        ],
+      },
+      {
+        titulo: "Con quién los compartimos",
+        parrafos: [
+          "No vendemos sus datos. Se almacenan en servicios de terceros que nos prestan alojamiento y hojas de cálculo (Google y Vercel), que los tratan por nuestra cuenta.",
+          "Si su banda es seleccionada, su nombre, ciudad y redes sociales se darán a conocer para promover el concierto.",
+        ],
+      },
+      {
+        titulo: "Datos de sus integrantes",
+        parrafos: [
+          "Quien postula declara contar con el consentimiento de los integrantes para compartir sus nombres y funciones con Talento para Dios.",
+        ],
+      },
+      {
+        titulo: "Cuánto tiempo los conservamos",
+        parrafos: [
+          "El tiempo necesario para las finalidades anteriores o hasta que soliciten su cancelación.",
+        ],
+      },
+      {
+        titulo: "Sus derechos",
+        parrafos: [
+          "Pueden acceder a sus datos, rectificarlos, cancelarlos u oponerse a su tratamiento (derechos ARCO), y revocar su consentimiento, escribiendo al correo de contacto. Indiquen su nombre, la banda y qué solicitan. Responderemos en los plazos que marca la ley.",
+        ],
+      },
+      {
+        titulo: "Cambios a este aviso",
+        parrafos: ["Publicaremos cualquier cambio en esta misma página."],
+      },
+    ],
   },
   agradecimiento: {
     kicker: "Agradecimiento",
@@ -556,6 +625,9 @@ export const es = {
           "Grabamos en vivo, en una sola toma por canción, sin cortes, corrección de afinación ni posproducción de audio o video.",
         confIntegrantes:
           "Los integrantes de los videos son los mismos que se presentarían en el concierto.",
+        confPrivacidadAntes: "Leímos el ",
+        confPrivacidadEnlace: "aviso de privacidad",
+        confPrivacidadDespues: " y contamos con el consentimiento de los integrantes para compartir sus datos.",
         confContacto:
           "Autorizamos que el equipo de Talento para Dios revise nuestro material y nos contacte por WhatsApp o correo.",
       },
@@ -569,6 +641,7 @@ export const es = {
       errorEnlace: "Escribe un enlace completo que empiece con https://",
       errorNumero: "Escribe un número de 1 o más.",
       errorPaso: "Revisa los campos marcados para continuar.",
+      errorCerrada: "La inscripción ya cerró. Gracias por querer participar; escríbannos si tienen dudas.",
       errorEnvio:
         "No pudimos enviar su postulación en este momento. Intenten de nuevo en unos minutos.",
       exito: {

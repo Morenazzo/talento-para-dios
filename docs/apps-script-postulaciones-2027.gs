@@ -51,6 +51,7 @@ var COLUMNAS = [
   "confVivo",
   "confIntegrantes",
   "confContacto",
+  "aceptaPrivacidad",
 ];
 
 function doPost(e) {
