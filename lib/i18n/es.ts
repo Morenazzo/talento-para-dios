@@ -474,6 +474,12 @@ export const es = {
           "Las bandas seleccionadas que se presenten recibirán este reconocimiento de Talento para Dios. Les servirá como carta de presentación ante iglesias y recintos asociados para que puedan considerarlas en futuras invitaciones.",
       },
     },
+    mision: {
+      kicker: "Misión y propósito",
+      convocatoria:
+        "Esta convocatoria es parte de esa misión. Buscamos misioneros musicales: bandas y ministerios que buscan más que fama — llevar el mensaje de Cristo e impactar a la sociedad a través de sus canciones.",
+      compactoIntro: "Esta audición existe para algo más que un concierto:",
+    },
     postular: {
       meta: {
         titulo: "Postula a tu banda — Convocatoria 2027",
@@ -588,7 +594,6 @@ export const es = {
       intro:
         "Estamos cerrando los últimos detalles. Cuando estén confirmados, los publicaremos aquí mismo.",
       porConfirmar: "Por confirmar",
-      vistaPrevia: "En vista previa",
       abierto: "Ya disponible",
       filas: {
         enlace: "Enlace de envío",

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CalendarDays, MapPin, Clock, Mic2, ArrowRight, ExternalLink, Eye } from "lucide-react";
+import { CalendarDays, MapPin, Clock, Mic2, ArrowRight, ExternalLink } from "lucide-react";
 import { imagenOg } from "@/lib/imagen-og";
 import { SiteNavbar } from "@/components/sections/SiteNavbar";
 import { Footer } from "@/components/sections/Footer";
+import { MisionConvocatoria } from "@/components/convocatoria/MisionConvocatoria";
 import { Logo } from "@/components/Logo";
 import { getDiccionario, esLocale, ruta, type Locale } from "@/lib/i18n";
 import { evento, convocatoria2027 } from "@/config/evento";
@@ -71,7 +72,9 @@ export default function ConvocatoriaPage({
   const { lang } = params;
   const c = getDiccionario(lang).convocatoria27;
   const { modo, cierre, resultados } = convocatoria2027.inscripcion;
-  const hayFormulario = modo !== "proximamente";
+  // El formulario solo se enlaza desde aquí cuando la inscripción está abierta.
+  // En "vista-previa" existe, pero sin enlaces: se comparte la URL directa.
+  const hayFormulario = modo === "abierta";
 
   const avisoHref = `mailto:${evento.contacto.correo}?subject=${encodeURIComponent(
     c.avisoAsunto
@@ -92,12 +95,7 @@ export default function ConvocatoriaPage({
   const filas = [
     {
       etiqueta: c.inscripcion.filas.enlace,
-      valor:
-        modo === "abierta"
-          ? c.inscripcion.abierto
-          : modo === "vista-previa"
-            ? c.inscripcion.vistaPrevia
-            : c.inscripcion.porConfirmar,
+      valor: hayFormulario ? c.inscripcion.abierto : c.inscripcion.porConfirmar,
       listo: hayFormulario,
     },
     {
@@ -125,15 +123,6 @@ export default function ConvocatoriaPage({
         >
           <div aria-hidden className="absolute inset-0 bg-destello-hero" />
           <div className="container relative z-10 flex max-w-4xl flex-col items-center text-center">
-            {modo === "vista-previa" && (
-              <p
-                role="note"
-                className="mb-8 flex items-start gap-3 rounded-2xl border border-dorado/40 bg-dorado/10 p-4 text-left text-sm leading-relaxed text-dorado-claro"
-              >
-                <Eye aria-hidden className="mt-0.5 h-4 w-4 shrink-0" />
-                {c.postular.vistaPrevia}
-              </p>
-            )}
             <Logo className="h-20 w-20" />
             <p className="mt-6 text-xs font-medium uppercase tracking-[0.3em] text-dorado">
               {c.kicker}
@@ -173,6 +162,8 @@ export default function ConvocatoriaPage({
             </div>
           </div>
         </section>
+
+        <MisionConvocatoria lang={lang} />
 
         {/* Siete lugares */}
         <section

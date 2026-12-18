@@ -474,6 +474,12 @@ export const en: Diccionario = {
           "Selected bands that perform will receive this recognition from Talento para Dios. It will serve as a letter of introduction to partner churches and venues so they can consider you for future invitations.",
       },
     },
+    mision: {
+      kicker: "Mission and purpose",
+      convocatoria:
+        "This call is part of that mission. We are looking for musical missionaries: bands and ministries that seek more than fame — to carry the message of Christ and impact society through their songs.",
+      compactoIntro: "This audition exists for more than a concert:",
+    },
     postular: {
       meta: {
         titulo: "Apply with your band — 2027 Call",
@@ -588,7 +594,6 @@ export const en: Diccionario = {
       intro:
         "We are finalizing the last details. Once they are confirmed, we will publish them right here.",
       porConfirmar: "To be confirmed",
-      vistaPrevia: "In preview",
       abierto: "Available now",
       filas: {
         enlace: "Submission link",

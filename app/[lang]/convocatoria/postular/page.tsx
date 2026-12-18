@@ -6,6 +6,7 @@ import { imagenOg } from "@/lib/imagen-og";
 import { SiteNavbar } from "@/components/sections/SiteNavbar";
 import { Footer } from "@/components/sections/Footer";
 import { Logo } from "@/components/Logo";
+import { MisionConvocatoria } from "@/components/convocatoria/MisionConvocatoria";
 import { FormularioPostulacion } from "@/components/convocatoria/FormularioPostulacion";
 import { getDiccionario, esLocale, ruta } from "@/lib/i18n";
 import { evento, convocatoria2027 } from "@/config/evento";
@@ -95,7 +96,8 @@ export default function PostularPage({ params }: { params: { lang: string } }) {
           aria-labelledby="antes-titulo"
           className="relative overflow-hidden bg-noche pb-10"
         >
-          <div className="container relative z-10 max-w-3xl">
+          <div className="container relative z-10 max-w-3xl space-y-6">
+            <MisionConvocatoria lang={lang} compacto />
             <div className="rounded-2xl border border-noche-borde bg-noche-panel p-6">
               <h2
                 id="antes-titulo"

@@ -23,8 +23,11 @@ export const convocatoriaAbierta = false;
  * `inscripcion.modo` controla el formulario de postulación (/convocatoria/postular):
  *  - "proximamente": el formulario no existe (404) y la página ofrece
  *    "Avísame cuando abra" por correo. Es el estado publicado hoy.
- *  - "vista-previa": el formulario se ve y se puede llenar, pero NO envía ni
- *    guarda nada, y no se indexa. Sirve para revisarlo con el equipo.
+ *  - "vista-previa": el formulario existe en /convocatoria/postular pero sin
+ *    ningún enlace desde el sitio (hay que compartir la URL directa): se
+ *    puede llenar, pero NO envía ni guarda nada, no se indexa y muestra un
+ *    aviso. Sirve para revisarlo con el equipo o la dirección. La página
+ *    pública /convocatoria sigue mostrando "Avísame cuando abra".
  *  - "abierta": el formulario envía las postulaciones a Google Sheets
  *    (requiere POSTULACIONES_WEBHOOK_URL en Vercel; ver docs/).
  *
