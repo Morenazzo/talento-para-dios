@@ -77,13 +77,14 @@ export function inscripcionVigente(ahora: Date = new Date()) {
 
 /**
  * Aviso de privacidad (/privacidad). La ley (LFPDPPP) exige que el aviso
- * indique la identidad y el domicilio de quien trata los datos: PENDIENTE
- * llenar `domicilio` (y, si aplica, el nombre legal completo en `responsable`)
- * y que lo revise quien lleve lo legal. Mientras sea `null`, no se muestra.
+ * indique la identidad y el domicilio de quien trata los datos. Domicilio
+ * confirmado por el equipo. PENDIENTE: si aplica, el nombre legal completo en
+ * `responsable`, y que quien lleve lo legal revise el texto. Si `domicilio`
+ * es `null`, no se muestra.
  */
 export const privacidad = {
   responsable: "Talento para Dios",
-  domicilio: null as string | null,
+  domicilio: "Luz Saviñón 725, colonia Del Valle, C.P. 03100, Ciudad de México, México" as string | null,
   actualizado: "2026-12-18",
 };
 
