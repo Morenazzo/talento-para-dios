@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CalendarDays, MapPin, Clock, Mic2, ArrowRight, ExternalLink } from "lucide-react";
+import { CalendarDays, MapPin, Clock, Mic2, ArrowRight, ExternalLink, Eye } from "lucide-react";
 import { imagenOg } from "@/lib/imagen-og";
 import { SiteNavbar } from "@/components/sections/SiteNavbar";
 import { Footer } from "@/components/sections/Footer";
@@ -69,23 +70,19 @@ export default function ConvocatoriaPage({
   if (!esLocale(params.lang)) notFound();
   const { lang } = params;
   const c = getDiccionario(lang).convocatoria27;
-  const { enlaceEnvio, cierre, resultados } = convocatoria2027.inscripcion;
+  const { modo, cierre, resultados } = convocatoria2027.inscripcion;
+  const hayFormulario = modo !== "proximamente";
 
   const avisoHref = `mailto:${evento.contacto.correo}?subject=${encodeURIComponent(
     c.avisoAsunto
   )}&body=${encodeURIComponent(c.avisoCuerpo)}`;
 
-  /** Con enlace de envío: postular. Sin él: pedir aviso por correo. */
-  const cta = enlaceEnvio ? (
-    <a
-      href={enlaceEnvio}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={BOTON}
-    >
+  /** Con formulario (abierto o en vista previa): postular. Sin él: pedir aviso por correo. */
+  const cta = hayFormulario ? (
+    <Link href={ruta(lang, "/convocatoria/postular")} className={BOTON}>
       {c.ctaAbierta}
       <ArrowRight aria-hidden className="h-5 w-5" />
-    </a>
+    </Link>
   ) : (
     <a href={avisoHref} className={BOTON}>
       {c.ctaAvisame}
@@ -95,8 +92,13 @@ export default function ConvocatoriaPage({
   const filas = [
     {
       etiqueta: c.inscripcion.filas.enlace,
-      valor: enlaceEnvio ? c.inscripcion.abierto : c.inscripcion.porConfirmar,
-      listo: Boolean(enlaceEnvio),
+      valor:
+        modo === "abierta"
+          ? c.inscripcion.abierto
+          : modo === "vista-previa"
+            ? c.inscripcion.vistaPrevia
+            : c.inscripcion.porConfirmar,
+      listo: hayFormulario,
     },
     {
       etiqueta: c.inscripcion.filas.cierre,
@@ -123,6 +125,15 @@ export default function ConvocatoriaPage({
         >
           <div aria-hidden className="absolute inset-0 bg-destello-hero" />
           <div className="container relative z-10 flex max-w-4xl flex-col items-center text-center">
+            {modo === "vista-previa" && (
+              <p
+                role="note"
+                className="mb-8 flex items-start gap-3 rounded-2xl border border-dorado/40 bg-dorado/10 p-4 text-left text-sm leading-relaxed text-dorado-claro"
+              >
+                <Eye aria-hidden className="mt-0.5 h-4 w-4 shrink-0" />
+                {c.postular.vistaPrevia}
+              </p>
+            )}
             <Logo className="h-20 w-20" />
             <p className="mt-6 text-xs font-medium uppercase tracking-[0.3em] text-dorado">
               {c.kicker}
@@ -403,7 +414,7 @@ export default function ConvocatoriaPage({
             </dl>
 
             <div className="mt-10 flex flex-col items-start gap-5">
-              {!enlaceEnvio && (
+              {!hayFormulario && (
                 <p className="text-sm leading-relaxed text-marfil-suave">
                   {c.inscripcion.avisoTexto}
                 </p>

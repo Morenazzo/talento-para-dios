@@ -397,7 +397,7 @@ export const en: Diccionario = {
       { etiqueta: "Venue", valor: "Fuego Nuevo del Espíritu · Metepec" },
       { etiqueta: "Concert", valor: "Up to 2 hours" },
     ],
-    ctaAbierta: "Submit my application",
+    ctaAbierta: "Apply with my band",
     ctaAvisame: "Notify me when applications open",
     ctaComo: "How to apply",
     avisoAsunto: "I want to apply with my band — 2027 Call",
@@ -474,6 +474,107 @@ export const en: Diccionario = {
           "Selected bands that perform will receive this recognition from Talento para Dios. It will serve as a letter of introduction to partner churches and venues so they can consider you for future invitations.",
       },
     },
+    postular: {
+      meta: {
+        titulo: "Apply with your band — 2027 Call",
+        descripcion:
+          "Application form for the Talento para Dios 2027 audition: your band's details, two live songs and a folder with your materials.",
+      },
+      kicker: "2027 Call",
+      titulo: "Apply with your band",
+      intro:
+        "Tell us who you are, which two songs you will present, and share a folder with your videos and lyrics. It takes about 10 minutes.",
+      vistaPrevia:
+        "Preview for the team: this is how it will look when applications open. Nothing you type here is sent or saved.",
+      volver: "Back to the call",
+      antes: {
+        titulo: "Before you start, have ready",
+        items: [
+          "Two complete songs recorded live, a single take each, in MP4 or MOV. At least one must be an original composition by your project.",
+          "Both lyrics, exactly as you sing them in the videos.",
+          "A folder (Drive, Dropbox…) with both videos and both lyrics, with a link that opens without asking for permission.",
+        ],
+      },
+      obligatorio: "Fields marked with * are required.",
+      paso: "Step",
+      de: "of",
+      pasos: {
+        banda: "Your band",
+        integrantes: "Members",
+        cancion1: "Song 1 · original",
+        cancion2: "Song 2",
+        carpeta: "Materials folder",
+        confirmacion: "Confirmation",
+      },
+      campos: {
+        nombreBanda: "Band or ministry name",
+        ciudad: "City",
+        origen: "Where are you applying from?",
+        local: "We are from Toluca and the area",
+        localAyuda: "We will give priority to local bands.",
+        foranea: "We come from another city",
+        foraneaAyuda:
+          "You may apply if you commit to travel, arrive on time for the sound check and take part in the gathering.",
+        compromisoViaje:
+          "We commit to travel, arrive on time for the sound check and take part in the gathering.",
+        presentacion: "Short introduction to your ministry",
+        presentacionAyuda: "Who you are, where you come from and what drives you. About 3 or 4 lines.",
+        redes: "Social media",
+        redesAyuda: "Instagram, YouTube, Spotify… you may add more than one.",
+        contactoNombre: "Contact person's name",
+        whatsapp: "Contact WhatsApp",
+        correo: "Email (optional)",
+        numIntegrantes: "Number of members",
+        integrantes: "Members and roles",
+        integrantesAyuda:
+          "One member per line, with their role. They must be the same people who appear in the videos and would perform at the concert.",
+        integrantesEjemplo: "María — vocals\nJuan — guitar",
+        titulo: "Song title",
+        autoria: "Authorship",
+        autoriaAyuda: "Who wrote the lyrics and music.",
+        duracion: "Length",
+        duracionEjemplo: "4:30",
+        tipo: "This song is…",
+        propia: "Our own composition",
+        otroAutor: "By another author",
+        otroAutorAyuda: "We want to hear what your arrangement adds.",
+        pistas: "Do you use backing tracks or sequences in this song?",
+        pistasDetalle: "Which elements are recorded and which do you play live?",
+        si: "Yes",
+        no: "No",
+        enlaceCarpeta: "Link to the folder with all your materials",
+        enlaceCarpetaAyuda:
+          "It must include both videos (MP4 or MOV, one take per song, with no cuts, pitch correction or post-production) and both lyrics, with the title, authorship and length of each song, identifying the originals.",
+        carpetaAbre: "We checked that the link opens without asking for permission.",
+        confVivo:
+          "We recorded live, in a single take per song, with no cuts, pitch correction or audio or video post-production.",
+        confIntegrantes:
+          "The members in the videos are the same people who would perform at the concert.",
+        confContacto:
+          "We authorize the Talento para Dios team to review our material and contact us by WhatsApp or email.",
+      },
+      carpetaNota:
+        "You can record with a phone. Make sure the band can be seen, the lyrics can be understood and the voices and instruments can be told apart. Camera quality and number of followers do not affect the selection.",
+      atras: "Back",
+      siguiente: "Next",
+      enviar: "Submit application",
+      enviando: "Sending…",
+      errorCampo: "This field is required.",
+      errorEnlace: "Enter a full link starting with https://",
+      errorNumero: "Enter a number of 1 or more.",
+      errorPaso: "Check the marked fields to continue.",
+      errorEnvio:
+        "We could not send your application right now. Please try again in a few minutes.",
+      exito: {
+        titulo: "We received your application!",
+        texto:
+          "We will review your material and contact you by WhatsApp or email. Thank you for sharing your music.",
+        textoVistaPrevia:
+          "This is how the confirmation would look. Since this is a preview, nothing was sent or saved.",
+        otra: "Fill in another application",
+        volver: "Back to the call",
+      },
+    },
     sede: {
       kicker: "Venue",
       titulo: "Where the concert will be",
@@ -487,6 +588,7 @@ export const en: Diccionario = {
       intro:
         "We are finalizing the last details. Once they are confirmed, we will publish them right here.",
       porConfirmar: "To be confirmed",
+      vistaPrevia: "In preview",
       abierto: "Available now",
       filas: {
         enlace: "Submission link",
