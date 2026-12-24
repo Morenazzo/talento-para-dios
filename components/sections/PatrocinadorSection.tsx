@@ -4,7 +4,8 @@ import { evento } from "@/config/evento";
 import { getDiccionario, type Locale } from "@/lib/i18n";
 
 /**
- * Agradecimiento al patrocinador (Haggai International).
+ * Origen del proyecto: nace en un seminario de Haggai. Haggai pidió no
+ * presentarse como patrocinador ni «con el apoyo de»; solo como origen.
  *
  * Guía de marca de Haggai: sobre fondo blanco va el logo a todo color, sin
  * recolorear, deformar ni redibujar, y con espacio libre alrededor (la altura
@@ -42,7 +43,7 @@ export function PatrocinadorSection({ lang }: { lang: Locale }) {
               <p className="text-marfil">{a.gracias}</p>
             </div>
 
-            <dl className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-dorado/20 bg-dorado/20 sm:grid-cols-3">
+            <dl className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-dorado/20 bg-dorado/20 sm:grid-cols-2">
               {a.datos.map((d) => (
                 <div key={d.etiqueta} className="bg-noche px-5 py-4">
                   <dt className="text-xs uppercase tracking-[0.2em] text-dorado">
