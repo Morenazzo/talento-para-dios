@@ -202,7 +202,7 @@ export const evento = {
     subidoEl: "2026-10-07",
     duracionISO: "PT1M17S",
   },
-  /** Sitio de Haggai México, patrocinador. */
+  /** Sitio de Haggai México (origen del proyecto; no presentarlo como patrocinador). */
   patrocinador: {
     url: "https://haggaimexico.com/",
   },

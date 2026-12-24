@@ -355,7 +355,7 @@ export const en: Diccionario = {
     contacto: "Contact",
     privacidad: "Privacy notice",
     lema: "Boosting emerging Christian talent to evangelize and transform culture.",
-    apoyo: "With the support of Haggai International",
+    apoyo: "An initiative born at a Haggai seminar",
     legal: "Thank you to everyone who made this night possible.",
     derechos: "Talento para Dios ®. All rights reserved.",
   },
@@ -428,21 +428,20 @@ export const en: Diccionario = {
     ],
   },
   agradecimiento: {
-    kicker: "Thank you",
-    titulo: "Thank you, Haggai International",
+    kicker: "Our origin",
+    titulo: "An initiative born at a Haggai seminar",
     parrafo1:
-      "This project was incubated by its co-founder, Edwin Moreno, during a Haggai international seminar in Malaysia in January 2025.",
+      "Talento para Dios was incubated by its co-founder, Edwin Moreno, during a Haggai international seminar in Malaysia in January 2025.",
     parrafo2:
-      "Since then, Haggai has been a sponsor of Talento para Dios and has supported the creation of concerts featuring emerging musical talent.",
+      "That training gave rise to the vision of creating concerts with emerging musical talent to carry the message of Christ through music.",
     gracias:
-      "Thank you for your support and for believing in a new generation that wants to carry the message of Christ through music.",
+      "We are grateful to Haggai for the training that inspired this project.",
     datos: [
       { etiqueta: "Origin", valor: "Haggai international seminar" },
       { etiqueta: "Place and date", valor: "Malaysia · January 2025" },
-      { etiqueta: "Haggai is a", valor: "Sponsor" },
     ],
     logoAlt: "Haggai International logo",
-    patrocinador: "With the support of",
+    patrocinador: "An initiative born at a seminar of",
     boton: "Visit Haggai Mexico",
   },
   convocatoria: {
