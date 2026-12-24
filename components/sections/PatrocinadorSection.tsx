@@ -18,8 +18,8 @@ export function PatrocinadorSection({ lang }: { lang: Locale }) {
 
   return (
     <section
-      id="patrocinadores"
-      aria-labelledby="patrocinadores-titulo"
+      id="origen"
+      aria-labelledby="origen-titulo"
       className="relative overflow-hidden bg-noche-carbon py-24 sm:py-32"
     >
       <div aria-hidden className="absolute inset-0 bg-destello-dorado" />
@@ -31,7 +31,7 @@ export function PatrocinadorSection({ lang }: { lang: Locale }) {
               {a.kicker}
             </p>
             <h2
-              id="patrocinadores-titulo"
+              id="origen-titulo"
               className="mt-4 font-display text-3xl font-bold leading-tight text-marfil sm:text-4xl lg:text-5xl"
             >
               {a.titulo}
